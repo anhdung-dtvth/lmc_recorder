@@ -1,6 +1,6 @@
 from pathlib import Path
 from PyQt5.QtCore import QThread, pyqtSignal
-from recorder.core.data_processor import DataProcessor
+from core.data_processor import DataProcessor
 
 
 class ProcessWorker(QThread):

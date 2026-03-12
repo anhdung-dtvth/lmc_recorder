@@ -7,10 +7,10 @@ from PyQt5.QtWidgets import (
     QWidget, QVBoxLayout, QHBoxLayout, QLabel,
     QPushButton, QComboBox, QGroupBox, QMessageBox, QCheckBox,
 )
-from recorder.utils.visualization import HandVisualizer
-from recorder.utils.lmc_capture import create_capture
-from recorder.config import VIS_WIDTH, VIS_HEIGHT, VIS_FPS, MOCK_FPS, DEFAULT_FPS, COUNTDOWN_SECONDS
-from recorder.core.session_manager import SessionManager
+from utils.visualization import HandVisualizer
+from utils.lmc_capture import create_capture
+from config import VIS_WIDTH, VIS_HEIGHT, VIS_FPS, MOCK_FPS, DEFAULT_FPS, COUNTDOWN_SECONDS
+from core.session_manager import SessionManager
 
 
 class RecordState(Enum):

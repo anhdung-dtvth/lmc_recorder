@@ -1,8 +1,8 @@
 from PyQt5.QtWidgets import (
     QMainWindow, QTabWidget,
 )
-from recorder.ui.collect_tab import CollectTab
-from recorder.ui.process_tab import ProcessTab
+from ui.collect_tab import CollectTab
+from ui.process_tab import ProcessTab
 
 
 class MainWindow(QMainWindow):

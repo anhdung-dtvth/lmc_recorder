@@ -14,7 +14,7 @@ def main():
     app = QApplication(sys.argv)
     app.setStyle("Fusion")
 
-    from recorder.ui.main_window import MainWindow
+    from ui.main_window import MainWindow
     window = MainWindow()
     window.show()
 

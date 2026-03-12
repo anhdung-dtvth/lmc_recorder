@@ -2,7 +2,7 @@ import json
 from pathlib import Path
 import numpy as np
 from datetime import datetime
-from recorder.config import RAW_DIR, SESSIONS_FILE
+from config import RAW_DIR, SESSIONS_FILE
 
 
 class SessionManager():

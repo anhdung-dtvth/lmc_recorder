@@ -6,9 +6,9 @@ from PyQt5.QtWidgets import (
     QGroupBox, QFileDialog, QMessageBox, QProgressBar, QTextEdit,
     QHeaderView,
 )
-from recorder.config import RAW_DIR, PROCESSED_DIR
-from recorder.core.data_processor import DataProcessor
-from recorder.core.process_worker import ProcessWorker
+from config import RAW_DIR, PROCESSED_DIR
+from core.data_processor import DataProcessor
+from core.process_worker import ProcessWorker
 
 
 class ProcessTab(QWidget):
